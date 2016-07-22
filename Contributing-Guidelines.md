@@ -8,6 +8,7 @@ Here are some guidelines to follow when contributing to source code:
 * Update the CHANGELOG.md with a summary of your changes if requested
 
 Updating the CHANGELOG.md:
+
 The change log is meant to chronicle significant changes in a human readable way. 
 
 * Include a description of changes associated with your commit(s)
