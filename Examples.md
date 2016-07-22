@@ -1,7 +1,7 @@
 This page curates examples of usage. These snippets are meant to help illustrate functionality. Feel free to add your own!
 
 ## Contents
-* [Creating an engine](Create-an-Engine)
+* [Creating an engine](https://github.com/Teradata/sqlalchemy-teradata/wiki/Examples#create-an-engine)
 
 ### Create an Engine
 
