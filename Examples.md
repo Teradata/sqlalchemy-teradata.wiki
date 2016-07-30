@@ -24,7 +24,7 @@ The engine is the interface to the database. It defers decisions to the `Teradat
 
 # Querying
 
-SQLAlchemy provides a core expression language that programmatically generates SQL. Applications are typically built on top of the Core Expressions API. Functions such as ``select```, ```insert```, ```delete``` are used to generate the sql string. In fact, the SQLAlchemy ORM is one such "application". The ORM provides a Query object that can also be used to query the database.
+SQLAlchemy provides a core expression language that programmatically generates SQL. Applications are typically built on top of the Core Expressions API. Functions such as ```select```, ```insert```, ```delete``` are used to generate the sql string. In fact, the SQLAlchemy ORM is one such "application". The ORM provides a Query object that can also be used to query the database.
 
 ## Data Manipulation Language
 
