@@ -1,7 +1,7 @@
 This page curates examples of usage. These snippets are meant to help illustrate functionality. Feel free to add your own!
 
 # Contents
-* [Creating an engine](https://github.com/Teradata/sqlalchemy-teradata/wiki/Examples#create-an-engine)
+* [Create an Engine](Create-an-Engine)
 * [Data Definition Language](#Data-Definition-Language)
     * [Creating a Table](#Creating-a-Table)
     * [Delete a Table](#Delete-a-Table)
@@ -22,7 +22,9 @@ td_engine = create_engine('teradata://dbuser:passw@host.com')
 
 The engine is the interface to the database. It defers decisions to the `TeradataDialect` which provides access to [connection objects](https://www.python.org/dev/peps/pep-0249/#connection-objects) provided by the DBAPI implementation. The [database url](http://docs.sqlalchemy.org/en/latest/core/engines.html#database-urls) provided determines which database to connect against.  
 
-# Querying
+## Data Definition Language
+### Creating a Table
+### Delete a Table
 
 SQLAlchemy provides a core expression language that programmatically generates SQL. Applications are typically built on top of the Core Expressions API. Functions such as ```select```, ```insert```, ```delete``` are used to generate the sql string. In fact, the SQLAlchemy ORM is one such "application". The ORM provides a Query object that can also be used to query the database.
 
