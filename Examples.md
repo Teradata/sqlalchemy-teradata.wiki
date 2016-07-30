@@ -1,15 +1,15 @@
 This page curates examples of usage. These snippets are meant to help illustrate functionality. Feel free to add your own!
 
 # Contents
-* [Create an Engine](#Create-an-Engine)
-* [Data Definition Language](#Data-Definition-Language)
-    * [Creating a Table](#Creating-a-Table)
-    * [Delete a Table](#Delete-a-Table)
-* [Data Manipulation Language](#Data-Manipulation-Language)
-    * [Select](#Select)
-    * [Insert](#Insert)
-    * [Update](#Update)
-    * [Delete](#Delete)
+* [Create an Engine](#create-an-engine)
+* [Data Definition Language](#data-definition-language)
+    * [Creating a Table](#creating-a-table)
+    * [Delete a Table](#delete-a-table)
+* [Data Manipulation Language](#data-manipulation-language)
+    * [Select](#select)
+    * [Insert](#insert)
+    * [Update](#update)
+    * [Delete](#delete)
 
 # Create an Engine
 
