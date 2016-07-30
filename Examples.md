@@ -33,7 +33,7 @@ SQLAlchemy provides a core expression language that programmatically generates S
 ### Select
 Select statements are the one of the most common SQL queries. We use the ```select``` function provided by SQLAlchemy to generate a select statement. The result of ```select``` is a [Select](http://docs.sqlalchemy.org/en/latest/core/selectable.html?highlight=select#sqlalchemy.sql.expression.Select) object that represents a select statement.
 
-* [Simple ```select```](#Simple-```select```)
+* [Simple ```select```](#simple-```select```)
 * [The FROM clause] (#from-clause)
 * [The WHERE clause](#where-clause)
 * [LIMIT](#limit)
