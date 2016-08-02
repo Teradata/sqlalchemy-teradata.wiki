@@ -26,7 +26,7 @@ The connect url in the example above takes the following:
 
 * Dialect + DB combination: `teradata://` specifies the TeradataDialect as the Dialect to use with the [tdodbc](https://github.com/Teradata/PyTd/blob/master/teradata/tdodbc.py) module. 
 * User: specified as `dbuser` above
-* Password: specified as `pass` above
+* Password: specified as `passw` above
 * Host: specified as `host.com` above
 
 ## Data Definition Language
