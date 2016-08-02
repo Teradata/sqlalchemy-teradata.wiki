@@ -23,10 +23,11 @@ td_engine = create_engine('teradata://dbuser:passw@host.com')
 The engine is the interface to the database. It defers decisions to the `TeradataDialect` which provides access to [connection objects](https://www.python.org/dev/peps/pep-0249/#connection-objects) provided by the DBAPI implementation. The [database url](http://docs.sqlalchemy.org/en/latest/core/engines.html#database-urls) provided determines which database to connect against. 
 
 The connect url in the example above takes the following:
-    * Dialect + DB combination: `teradata://` specifies the TeradataDialect as the Dialect to use with the [tdodbc](https://github.com/Teradata/PyTd/blob/master/teradata/tdodbc.py) module. 
-    * User: specified as `dbuser` above
-    * Password: specified as `pass` above
-    * Host: specified as `host.com` above
+
+* Dialect + DB combination: `teradata://` specifies the TeradataDialect as the Dialect to use with the [tdodbc](https://github.com/Teradata/PyTd/blob/master/teradata/tdodbc.py) module. 
+* User: specified as `dbuser` above
+* Password: specified as `pass` above
+* Host: specified as `host.com` above
 
 ## Data Definition Language
 ### Creating a Table
