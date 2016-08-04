@@ -3,13 +3,9 @@ This page curates examples of usage. These snippets are meant to help illustrate
 # Contents
 * [Create an Engine](#create-an-engine)
 * [Data Definition Language](#data-definition-language)
-    * [Creating a Table](#creating-a-table)
-    * [Delete a Table](#delete-a-table)
 * [Data Manipulation Language](#data-manipulation-language)
-    * [Select](#select)
-    * [Insert](#insert)
-    * [Update](#update)
-    * [Delete](#delete)
+
+
 
 # Create an Engine
 
@@ -30,12 +26,19 @@ The connect url in the example above takes the following:
 * Host: specified as `host.com` above
 
 ## Data Definition Language
+  * [Creating a Table](#creating-a-table)
+  * [Delete a Table](#delete-a-table)
+
 ### Creating a Table
 ### Delete a Table
 
 SQLAlchemy provides a core expression language that programmatically generates SQL. Applications are typically built on top of the Core Expressions API. Functions such as ```select```, ```insert```, ```delete``` are used to generate the sql string. In fact, the SQLAlchemy ORM is one such "application". The ORM provides a Query object that can also be used to query the database.
 
 ## Data Manipulation Language
+  * [Select](#select) 
+  * [Insert](#insert)
+  * [Update](#update)
+  * [Delete](#delete)
 
 ### Select
 Select statements are the one of the most common SQL queries. We use the ```select``` function provided by SQLAlchemy to generate a select statement. The result of ```select``` is a [Select](http://docs.sqlalchemy.org/en/latest/core/selectable.html?highlight=select#sqlalchemy.sql.expression.Select) object that represents a select statement.
