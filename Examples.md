@@ -6,7 +6,7 @@ This page curates examples of usage. These snippets are meant to help illustrate
 * [Data Manipulation Language](#data-manipulation-language)
 
 ## Connections
-  * [Create an Engine](#create-an-engine)
+  * [Create an Engine](#creating-an-engine)
 
 ### Creating an Engine
 This example illustrates how to create a connection against a Teradata database using `engine`. You must be able to connect to a machine with Teradata installed. Currently, the connection to Teradata is done using the DBAPI implementation in the [teradata](https://github.com/Teradata/PyTd) library. This requires you install the Teradata ODBC driver appropriate for your OS. The driver is available for [Linux](http://downloads.teradata.com/download/connectivity/odbc-driver/linux), [Mac](https://downloads.teradata.com/download/connectivity/teradata-odbc-driver-for-mac-os-x), and [Windows](https://downloads.teradata.com/download/connectivity/odbc-driver/windows).
