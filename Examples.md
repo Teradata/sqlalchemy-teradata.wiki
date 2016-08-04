@@ -42,7 +42,7 @@ This creates an engine that essentially passes execution of a SQL statement to t
 metadata.create_all(mock_engine, checkfirst=False)
 ```
 
-The CREATE TABLE DDL gets passed to `dump` which will print the DDL to stdout.
+The CREATE TABLE DDL gets passed to `dump` which will print the DDL to stdout instead of actually passing it to the database.
 
 
 ## Data Definition Language
