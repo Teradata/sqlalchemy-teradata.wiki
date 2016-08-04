@@ -50,9 +50,10 @@ The CREATE TABLE DDL gets passed to `dump` which will print the DDL to stdout.
 ### Creating a Table
 ### Delete a Table
 
+## Data Manipulation Language
+
 SQLAlchemy provides a core expression language that programmatically generates SQL. Applications are typically built on top of the Core Expressions API. Functions such as ```select```, ```insert```, ```delete``` are used to generate the sql string. In fact, the SQLAlchemy ORM is one such "application". The ORM provides a Query object that can also be used to query the database.
 
-## Data Manipulation Language
   * [Select](#select) 
   * [Insert](#insert)
   * [Update](#update)
