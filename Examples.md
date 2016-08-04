@@ -1,14 +1,14 @@
 This page curates examples of usage. These snippets are meant to help illustrate functionality. Feel free to add your own!
 
 # Contents
-* [Create an Engine](#create-an-engine)
+* [Connections](#connections)
 * [Data Definition Language](#data-definition-language)
 * [Data Manipulation Language](#data-manipulation-language)
 
+## Connections
+  * [Create an Engine](#create-an-engine)
 
-
-# Create an Engine
-
+### Creating an Engine
 This example illustrates how to create a connection against a Teradata database using `engine`. You must be able to connect to a machine with Teradata installed. Currently, the connection to Teradata is done using the DBAPI implementation in the [teradata](https://github.com/Teradata/PyTd) library. This requires you install the Teradata ODBC driver appropriate for your OS. The driver is available for [Linux](http://downloads.teradata.com/download/connectivity/odbc-driver/linux), [Mac](https://downloads.teradata.com/download/connectivity/teradata-odbc-driver-for-mac-os-x), and [Windows](https://downloads.teradata.com/download/connectivity/odbc-driver/windows).
 
 ```python
@@ -24,6 +24,24 @@ The connect url in the example above takes the following:
 * User: specified as `dbuser` above
 * Password: specified as `passw` above
 * Host: specified as `host.com` above
+
+It is sometimes useful to mock the underlying database connection whenever the database isn't needed. For example, testing compiler SQL rendering. 
+
+```python
+def dump(sql, *multiparams, **params):
+    print(sql.compile(dialect=mock_engine.dialect))
+
+mock_engine = create_engine('teradata://', strategy='mock', executor=dump)
+```
+
+This creates an engine that essentially passes execution of a SQL statement to the function passed to `executor`. This also happens when the engine is used indirectly (like in creating tables using `metadata.create_all()`).
+
+```python
+metadata.create_all(mock_engine, checkfirst=False)
+```
+
+The CREATE TABLE DDL gets passed to `dump` which will print the DDL to stdout.
+
 
 ## Data Definition Language
   * [Creating a Table](#creating-a-table)
