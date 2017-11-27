@@ -44,6 +44,21 @@ metadata.create_all(mock_engine, checkfirst=False)
 
 The CREATE TABLE DDL gets passed to `dump` which will print the DDL to stdout instead of actually passing it to the database.
 
+You can also specify the connection more formally as a URL:
+```python
+from sqlalchemy.engine import url as sqla_url
+
+db_connect_url = sqla_url.URL(
+            drivername='teradata',
+            username=username,
+            password=password,
+            host=host,
+            port=port,
+            database=database),
+)
+create_engine(db_connect_url)
+```
+where the corresponding values in the URL are provided by the user.
 
 ## Data Definition Language
   * [Creating a Table](#creating-a-table)
