@@ -36,6 +36,13 @@ def dump(sql, *multiparams, **params):
 mock_engine = create_engine('teradata://', strategy='mock', executor=dump)
 ```
 
+The engine doesn't actually connect to the database until it is needed. To test if the connection works you can `execute` a query.
+
+```python
+sql = 'select * from dbc.usersV'
+result = td_engine.execute(sql)
+```
+
 This creates an engine that essentially passes execution of a SQL statement to the function passed to `executor`. This also happens when the engine is used indirectly (like in creating tables using `metadata.create_all()`).
 
 ```python
