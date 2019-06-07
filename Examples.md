@@ -27,6 +27,16 @@ The connect url in the example above takes the following:
 * Password: specified as `passw` above
 * Host: specified as `host.com` above
 
+The url can take mutiple arguments that can be passed to the underlying tdodbc.OdbcConnection object's contructor in the teradata library:
+```python
+
+# single parameter
+e = sqlalchemy.create_engine('teradata://user:pass@host/?dsn=mydsn')
+
+# multiple parameters separated with &
+e = sqlalchemy.create_engine('teradata://user:pass@host/?dsn=mydsn&driver=mydriver')
+```
+
 It is sometimes useful to mock the underlying database connection whenever the database isn't needed. For example, testing compiler SQL rendering. 
 
 ```python
